@@ -1,0 +1,12 @@
+{
+  "name": "comp4601-l6",
+  "version": "1.0.0",
+  "description": "User-based collaborative filtering recommender system",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
